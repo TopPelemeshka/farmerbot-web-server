@@ -34,8 +34,8 @@ app.use(express.json()); // Для парсинга JSON тел запросов
 
 // Rate Limiter для защиты веб-сервера
 const limiter = rateLimit({
-	windowMs: 15 * 60 * 1000, // 15 минут
-	max: 200, // Лимит запросов с одного IP
+	windowMs: 10 * 60 * 1000, // 10 минут
+	max: 10000, // Лимит запросов с одного IP
 	standardHeaders: true,
 	legacyHeaders: false,
     message: 'Слишком много запросов с вашего IP, попробуйте позже.',
